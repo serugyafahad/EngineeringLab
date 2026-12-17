@@ -1,0 +1,69 @@
+﻿
+# EngineeringLab local environment
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# EngineeringLab local data
+.backups/
+.recovery/
+Outputs/
+Projects/
+
+# Packaging outputs
+build/
+dist/
+*.exe
+*.apk
+*.msi
+
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+Outputs/
+.engineeringlab-backups/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+Outputs/
+.engineeringlab-backups/
+.env
+
+Python_Libraries.zip
