@@ -107,3 +107,7 @@ New functionality should include known-answer tests, documented assumptions, uni
 ## Licensing
 
 There is currently no `LICENSE` file at the repository root. Until the project owner adds an explicit license, do not assume that the source is licensed for redistribution, modification or commercial reuse.
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and verification expectations, and [SECURITY.md](SECURITY.md) for security reporting guidance.
