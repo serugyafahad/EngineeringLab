@@ -84,7 +84,14 @@ Before treating a build as a release, verify the following on the target Windows
 - Exported files open correctly and are saved to the expected output location.
 - Long-running operations can be stopped safely and do not leave stale processes.
 
-Experimental OCR integrations may be slow or inaccurate. SPICE-related examples require their relevant external runtime. No complete test-suite command or verified release-artifact workflow is documented here yet; add those only after they are present and reproducibly passing in the repository.
+Experimental OCR integrations may be slow or inaccurate. SPICE-related examples require their relevant external runtime. The GitHub Actions workflow in `.github/workflows/checks.yml` now compiles the current Python modules and runs the known-answer MNA cases maintained in `Core/mna_solver.py`. This is a narrow solver/syntax check, not a full desktop acceptance suite. Run the same checks locally with:
+
+```powershell
+python -m compileall -q Core Circuits Simulator Fundamentals DesktopApps
+python Core/mna_solver.py
+```
+
+
 
 ## Development direction
 
